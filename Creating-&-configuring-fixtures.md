@@ -27,7 +27,7 @@ Can be either:
 A boolean value, toggles whether the head will show. Recommended to set to false when not using guardian or line particle. 
 
 ## Particle
-This section only applies (except for length) when effect is set to length.
+This section only applies (except for length) when effect is set to particle.
 
 ### Particle
 Must be exact name (case insensitive) of any minecraft particle.
