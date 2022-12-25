@@ -25,6 +25,7 @@ Alternatively delete it from the config.
 ---
 ### Starting / stopping a motion
 `/sv fixture <startmotion/stopmotion> <fixture name> <motion name>`
+Only when starting a motion must a motion name be specified.
 
 ---
 
