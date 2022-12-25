@@ -20,6 +20,16 @@ Adds the mentioned fixtures to the mentioned group.
 `/sv group removefixture <group name> <fixture name(s)>`
 
 ---
+
+### Turning groups on / off
+`/sv group <start/stop> <groupname>`
+
+---
+### Starting motion for group
+`/sv group <startmotion/stopmotion> <group name> <motion name>`
+Only when starting a motion must a group name be specified.
+
+---
 # Config
 Groups can be created and modified all from within the config without the need for commands.  
 To create or modify a group, edit `groups.yml` config file and make sure it is structured like following:
