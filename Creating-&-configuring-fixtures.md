@@ -1,17 +1,17 @@
 # Commands
 ### Create a fixture
-To create a basic fixture, you simply run the command `/rv fixture create <name>`.  
+To create a basic fixture, you simply run the command `/sv fixture create <name>`.  
 The fixture hovers 2 blocks in front of you, move around to position it. Once you have found the good spot, click and it will stop following you.
 
 ---
 ### Edit mode
-By typing `/rv fixture edit` you will enter edit mode where you can see all of the placed fixtures and their names. Click on any fixture and it will start following you to change its position.  
+By typing `/sv fixture edit` you will enter edit mode where you can see all of the placed fixtures and their names. Click on any fixture and it will start following you to change its position.  
 Creating a new fixture automatically puts you into edit mode.
 
 ---
 ### Saving fixtures
-To save your newly created or updated fixture positions, type `/rv fixture save`. This stores all of the fixtures positions in the config and exits edit mode.  
-Alternatively, reload the plugin by typing `/rv reload` to discard any changes.
+To save your newly created or updated fixture positions, type `/sv fixture save`. This stores all of the fixtures positions in the config and exits edit mode.  
+Alternatively, reload the plugin by typing `/sv reload` to discard any changes.
 
 ---
 ### Removing fixtures
