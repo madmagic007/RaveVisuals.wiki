@@ -27,7 +27,7 @@ Adds the mentioned fixtures to the mentioned group.
 ---
 ### Starting motion for group
 `/sv group <startmotion/stopmotion> <group name> <motion name>`
-Only when starting a motion must a group name be specified.
+Only when starting a motion must a motion name be specified.
 
 ---
 # Config
