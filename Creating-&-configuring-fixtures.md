@@ -13,6 +13,21 @@ Creating a new fixture automatically puts you into edit mode.
 To save your newly created or updated fixture positions, type `/rv fixture save`. This stores all of the fixtures positions in the config and exits edit mode.  
 Alternatively, reload the plugin by typing `/rv reload` to discard any changes.
 
+---
+### Removing fixtures
+`/sv fixture remove <name>`
+Alternatively delete it from the config.
+
+---
+### Turning a fixture on /off.
+`/sv fixture <start/stop> <name>`
+
+---
+### Starting / stopping a motion
+`/sv fixture <startmotion/stopmotion> <fixture name> <motion name>`
+
+---
+
 # Config
 
 Examples can be found at the very bottom.
