@@ -65,3 +65,8 @@ Amount of particles created.
 
 ### Length
 Length of the beam if shape is set to line or effect is set to guardian. When shape is set to circle, this is the diameter.
+
+---
+# Config Examples
+![image](https://user-images.githubusercontent.com/51405665/209500611-1e7dcdc0-47f1-4c52-b1c0-e0a8fd67666e.png)
+![image](https://user-images.githubusercontent.com/51405665/209500702-553b1667-5bf6-465e-927a-105dfd780cd1.png)
