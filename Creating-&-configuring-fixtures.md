@@ -70,3 +70,7 @@ Length of the beam if shape is set to line or effect is set to guardian. When sh
 # Config Examples
 ![image](https://user-images.githubusercontent.com/51405665/209500611-1e7dcdc0-47f1-4c52-b1c0-e0a8fd67666e.png)
 ![image](https://user-images.githubusercontent.com/51405665/209500702-553b1667-5bf6-465e-927a-105dfd780cd1.png)
+![flamejet](https://user-images.githubusercontent.com/51405665/209654738-a12abb1e-f8ca-467b-a160-4d8b01c4e5df.gif)
+![lava-drip](https://user-images.githubusercontent.com/51405665/209654779-fc83b302-2277-401c-a787-644cf3c8cbaa.gif)
+![smokejet](https://user-images.githubusercontent.com/51405665/209654786-ca148692-1177-4d80-a465-09d5acc978fc.gif)
+![circle](https://user-images.githubusercontent.com/51405665/209655323-649a6b9a-8d94-4d25-9754-c05414e820f0.gif)
