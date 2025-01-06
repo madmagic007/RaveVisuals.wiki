@@ -1,4 +1,4 @@
-Motions are what makes the fixtures move around. Only changes the direction the head is facing (if head is enabled) and the direction of the beam if effect is set to `guardian` or shape is set to `line`.
+Motions are what makes the fixtures rotate in different directions. Only changes the direction the head is facing (if head is enabled) and the direction of the beam if effect is set to `guardian` or particle shape is set to `line`.
 
 # Config
 To create motions, edit `plugins/RaveVisuals/motions.yml` config file.
