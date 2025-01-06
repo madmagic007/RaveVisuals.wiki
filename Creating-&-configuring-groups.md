@@ -34,7 +34,7 @@ Starting a motion also turns all of the fixtures "on"
 ---
 ### Applying a state
 `/rv group applystate <stateName> <groupName>`\
-Applies the settings from the specified state on the fixtures in the specified groups.
+Applies the settings from the specified state on the fixtures in the specified group.
 
 ---
 # Config
