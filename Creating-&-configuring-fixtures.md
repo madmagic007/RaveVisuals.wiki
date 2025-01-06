@@ -32,6 +32,11 @@ Only when starting a motion must a motion name be specified.\
 When starting a motion, the named fixture runs the named motion and and runs indefinetly untill you stop it with `stopmoton` command.
 
 ---
+### Applying a state
+`/rv fixture applystate <stateName> <fixtureName>`\
+Applies the settings from the specified state on the specified fixture.
+
+---
 
 # Config
 Examples can be found at the [bottom](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-fixtures#config-examples).
