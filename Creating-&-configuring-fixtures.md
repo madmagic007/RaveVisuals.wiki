@@ -1,70 +1,75 @@
 # Commands
 ### Create a fixture
-To create a basic fixture, you simply run the command `/sv fixture create <name>`.  
-The fixture hovers 2 blocks in front of you, move around to position it. Once you have found the good spot, click and it will stop following you.
+To create a basic fixture, you simply run the command `/rv fixture create <name>`.\
+The fixture hovers 2 blocks in front of you, move around to position it. Once you have found the good spot, click and it will stop following you.\
+Rememer to run `/rv fixture save` to save your changes after removing a fixture.
 
 ---
 ### Edit mode
-By typing `/sv fixture edit` you will enter edit mode where you can see all of the placed fixtures and their names. Click on any fixture and it will start following you to change its position.  
+By typing `/rv fixture edit` you will enter edit mode where you can see all of the placed fixtures and their names. Click on any fixture and it will start following you to change its position.\
 Creating a new fixture automatically puts you into edit mode.
 
 ---
 ### Saving fixtures
-To save your newly created or updated fixture positions, type `/sv fixture save`. This stores all of the fixtures positions in the config and exits edit mode.  
-Alternatively, reload the plugin by typing `/sv reload` to discard any changes.
+To save your newly created or updated fixture positions, type `/rv fixture save`. This stores all of the fixtures positions in the config and exits edit mode.\
+Alternatively, reload the plugin by typing `/rv reload` to discard any changes.
 
 ---
 ### Removing fixtures
-`/sv fixture remove <name>`
-Alternatively delete it from the config.
+`/rv fixture remove <name>`\
+This removes a fixture from the game. Rememer to run `/rv fixture save` to save your changes after removing a fixture.\
+Alternatively, you can delete it from the config and reload the plugin with `/rv reload`.
 
 ---
 ### Turning a fixture on /off.
-`/sv fixture <start/stop> <name>`
+`/rv fixture <start/stop> <name>`\
+This will turn a fixture "on" or "off". This only means it will show its configured effect, this wil not start any motions or sequences.
 
 ---
 ### Starting / stopping a motion
-`/sv fixture <startmotion/stopmotion> <fixture name> <motion name>`
-Only when starting a motion must a motion name be specified.
+`/rv fixture <startmotion/stopmotion> <fixture name> <motion name>`\
+Only when starting a motion must a motion name be specified.\
+When starting a motion, the named fixture runs the named motion and and runs indefinetly untill you stop it with `stopmoton` command.
 
 ---
 
 # Config
+Examples can be found at the [bottom](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-fixtures#config-examples).
+Navigate to plugins/RaveVisuals/ and edit the fixtures.yml file.
 
-Examples can be found at the very bottom.
+Each root key will be a config section for a new fixture. The name of this key is the name of the fixture.\
+An example fixture is as follows:
 
-## Effect
-Can be either:
-* `guardian`: Guardian beam.
-* `particle`: This will allow the fixture to create any kind of particle effects. Refer to the below particle configuration.
+fixtures.yml:
+```yaml
+centerSpot:
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 480.5
+    y: 67.2
+    z: 94.3
+    pitch: 0.0
+    yaw: 180.0
+  effect: guardian
+  head: true
+  particle:
+    particle: "dust"
+    shape: line
+    color: '#0071FD'
+    direction: 0.0;0.0;0.0
+    speed: 0.0
+    amount: 0
+    length: 16.0
+```
 
----
-## Head
-A boolean value, toggles whether the head will show. Recommended to set to false when not using guardian or line particle. 
+| key      | type       | possible values          | description                                                                                                             |   |
+|----------|------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------|---|
+| location | sub config | <table><tr><td>key</td><td>type</td><td>possible values</td><td>description</td><td></td></tr><tr><td>==</td><td>/</td><td>/</td><td>This is a parsing key, used internally. DO NOT REMOVE</td><td></td></tr><tr><td>world</td><td>string</td><td>name of the world</td><td>defines what world a fixture is in</td><td></td></tr><tr><td>x</td><td>decimal number</td><td>any minecraft coordinate value</td><td>x location of the fixture</td><td></td></tr><tr><td>y</td><td>decimal number</td><td>any minecraft coordinate value</td><td>y location of the fixture</td><td></td></tr><tr><td>z</td><td>decimal number</td><td>any minecraft coordinate value</td><td>z location of the fixture</td><td></td></tr><tr><td>pitch</td><td>decimal number</td><td>-180 to 180</td><td>pitch of the fixture head</td><td></td></tr><tr><td>yaw</td><td>decimal number</td><td>-180 to 180</td><td>yaw of the fixture head</td><td></td></tr></table>                         | The location & rotation of the fixture                                                                                  |   |
+| effect   | string     | "guardian" or "particle" | The effect the fixture will display                                                                                     |   |
+| head     | boolean    | true or false            | Shows the "spotlight" texture on the fixture. Recommended to turn off when effect is not guardian or line particle type |   |
+| particle | sub config | <table><tr><td>key</td><td>type</td><td>possible values</td><td>description</td></tr><tr><td>particle</td><td>string</td><td>[particle name](https://minecraft.wiki/w/Particles_(Java_Edition))</td><td>when effet is set to &quot;particle&quot;, this particle effect will be used. name is case insensitive, make sure to include the underscores</td></tr><tr><td>shape</td><td>string</td><td>refer to particle shapes below</td><td>shape of the particle effects</td></tr><tr><td>color</td><td>hexadecimal string</td><td>any 6 character hex string. Must start with &#39;#&#39; and encased in quotes</td><td>color of the particle, if the particle supports colors</td></tr><tr><td>direction</td><td>string</td><td>3 decimal numbers seperated by &#39;;&#39;</td><td>direct offset of the particle. When &#39;speed&#39; is defined, particles will have a motion in this offset applied to them</td></tr><tr><td>speed</td><td>decimal number</td><td>any number</td><td>speed the particles will move in</td></tr><tr><td>amount</td><td>positive integer</td><td>any positive number</td><td>although there is no max value, its recommended to not use a too high value. This is the amount of particles that will spawn per step. Keep in mind the particle shapes spawn multiple particles by themselves. its recommended to keep this at 0 for non volumetric intended effects</td></tr><tr><td>length</td><td>positive decimal number</td><td>any positive value</td><td>how long the particle effect is. This key also works for guardian effect type</td></tr></table>                         | Configuration for the particle effect (if effect is set to particle). Only length will also apply to guardian effect    |   |
 
-## Particle
-This section only applies (except for length) when effect is set to particle.
-
-### Particle
-Must be exact name (case insensitive) of any minecraft particle.
-
-### Shape
-Can be either: line, circle or none
-
-### Color
-6 digit hex color that the particle will be (if the particle supports changing colors)
-
-### Direction
-3 dimensional vector separated by `;`. If shape is set to `none`, this allows you to create particles in a large area. If shape is `line`, the particles will move relatively in that direction from the origin.
-
-### Speed
-How fast the particles move if a direction is set.
-
-### Amount
-Amount of particles created.
-
-### Length
-Length of the beam if shape is set to line or effect is set to guardian. When shape is set to circle, this is the diameter.
 
 ---
 # Config Examples
