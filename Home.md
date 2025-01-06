@@ -29,7 +29,7 @@ You can define an initial state and a list of states which each get applied to t
 Each "step" has a delay after wich it will apply its defined state.\
 You can configure how many times it loops.
 
-# Scenes ([scene setup guide]())
+# Scenes ([scene setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-scenes))
 Scenes are like sequences, a sequential list of states, except with scenes you choose in each step which fixtures or groups are given what state.\
 Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.\
 You can configure how many times it loops.
