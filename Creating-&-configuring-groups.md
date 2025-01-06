@@ -1,38 +1,40 @@
-Grouping fixtures allows you to toggle (motions) on and off for a bunch of fixtures at once.
-
 # Commands
 
 ### Create
-`/sv group create <group name> <fixture name(s)>`  
+`/rv group create <group name> <fixture name(s)>`  
 Creates a group with name `<group name>`. Optionally append fixture name(s) to add them to the group immediately.
 
 ---
 ### Delete
-`/sv group delete <group name>`
+`/rv group delete <group name>`
 
 ---
 ### Adding fixtures
-`/sv group addfixture <group name> <fixture name(s)>`  
+`/rv group addfixture <group name> <fixture name(s)>`\
 Adds the mentioned fixtures to the mentioned group.
 
 ---
 ### Removing fixtures
-`/sv group removefixture <group name> <fixture name(s)>`
+`/rv group removefixture <group name> <fixture name(s)>`\
+Removes the mentioned fixtures to the mentioned group.
 
 ---
 
 ### Turning groups on / off
-`/sv group <start/stop> <groupname>`
+`/rv group <start/stop> <groupname>`\
+This will turn all fixtures in this group "on" or "off". This only means it will show its configured effect, this wil not start any motions or sequences.
 
 ---
 ### Starting motion for group
-`/sv group <startmotion/stopmotion> <group name> <motion name>`
-Only when starting a motion must a motion name be specified.
+`/rv group <startmotion/stopmotion> <group name> <motion name>`
+Only when starting a motion must a motion name be specified.\
+When starting a motion, the named grups runs the named motion on all of its fixtures and and runs indefinetly untill you stop it with stopmoton command.\
+Starting a motion also turns all of the fixtures "on"
 
 ---
 # Config
 Groups can be created and modified all from within the config without the need for commands.  
-To create or modify a group, edit `groups.yml` config file and make sure it is structured like following:
+To create or modify a group, edit `plugins/RaveVisuals/groups.yml` config file and make sure it is structured like following:
 
 ```yaml
 groupname1:
