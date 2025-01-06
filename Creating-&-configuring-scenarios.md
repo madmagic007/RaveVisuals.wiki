@@ -14,7 +14,7 @@ Note: after a scene has finished running, everything will remain as is after the
 To create scenes, edit `plugins/RaveVisual/scenes.yml`. Make individual scenarios structured like following:
 
 ```yaml
-exampleScenario1:
+exampleScene1:
   repetitions: 5
   scene:
     0:
@@ -39,7 +39,7 @@ exampleScenario1:
       exampleGroup1:
         enable: false
 ```
-This example scene called `exampleScenario1` executes the indexed sections under `scene` sequentially after a delay of `delay` in ticks:
+This example scene called `exampleScene1` executes the indexed sections under `scene` sequentially after a delay of `delay` in ticks:
 * Immediately it starts the motion `motionName1` for fixture with name `fixtureName1`.
 * 100 ticks later it changes the effect of all the fixtures in group with name `groupName1` to `particle` **and** starts motion with name `motionName2`.
 * 50 ticks later it applies state with name `state1` to fixture with name `fixtureName1` and all fixtures in group with name `groupName1`.
