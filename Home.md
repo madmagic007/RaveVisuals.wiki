@@ -1,2 +1,34 @@
 # Setup
-* [Setup Guide](https://github.com/madmagic007/RaveVisuals/wiki/Setup-Guide)
+This guide explains how to setup & configure all of the aspects to this plugin.\
+[Setup Guide](https://github.com/madmagic007/RaveVisuals/wiki/Setup-Guide)
+
+# Fixtures ([fixture setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-fixtures))
+Fixtures are the core component of this plugin. They are the "spots" or "lights", where all of the effects are emitted from.
+
+# Groups ([group setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-groups))
+Grouping fixtures into groups, allows you to control all of the grouped fixtures together using only the group name. You can create as many groups as you want, each fixture can be in multiple groups at the same time.
+
+# Motions ([motion setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-motions))
+To control the motion of the fixtures, "motions" are used. Create & define as many motions as you like, and run them on any fixtures at any given time.
+
+# States ([state setup guide]())
+States are collections of settings for fixtures, which can be applied to given fixtures or groups.
+With a state you can define:
+- turn effect on or off
+- active motion or rotation
+- active sequence
+- effect type
+- particle type (if applicable)
+- particle shape (if applicable)
+- particle color (if applicable)
+
+# Sequences ([sequence setup guide]())
+Sequences are a sequential list of states, which can be applied to given fixtures or groups after a given delay.
+You can define an initial state and a list of states which each get applied to the given fixtures or groups after the defined delay.
+Each "step" has a delay after wich it will apply its defined state.
+You can configure how many times it loops.
+
+# Scenes ([scene setup guide]())
+Scenes are like sequences, a sequential list of states, except with scenes you choose in each step which fixtures or groups are given what state.
+Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.
+You can configure how many times it loops.
