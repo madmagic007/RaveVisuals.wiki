@@ -1,9 +1,8 @@
 Motions are what makes the fixtures move around. Only changes the direction the head is facing (if head is enabled) and the direction of the beam if effect is set to `guardian` or shape is set to `line`.
 
 # Config
-To create motions, edit `motions.yml` config file.
+To create motions, edit `plugins/RaveVisuals/motions.yml` config file.
 Make individual motions structured like following:
-(Note, all keys/values must be lower case, except for motion names)
 
 ```yaml
 motionname:
