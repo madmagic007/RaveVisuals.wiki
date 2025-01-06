@@ -3,7 +3,7 @@
 ### Running a secene
 `/rv scene run <sceneName>`\
 Runs the secified scene from position 0.\
-Multiple scenes can run at the same time, so try to not run the same scene twice without it completing or any other scenes that target the same fixtures as it could have some undesirable effects.\
+Multiple scenes can run at the same time, so try to not run the same scene twice without it completing or any other scenes that target the same fixtures as it could have some undesirable effects.
 
 ### Stopping a scene
 `/rv scene stop <sceneName>`\
