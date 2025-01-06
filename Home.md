@@ -9,10 +9,11 @@ Fixtures are the core component of this plugin. They are the "spots" or "lights"
 Grouping fixtures into groups, allows you to control all of the grouped fixtures together using only the group name. You can create as many groups as you want, each fixture can be in multiple groups at the same time.
 
 # Motions ([motion setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-motions))
-To control the motion of the fixtures, "motions" are used. Create & define as many motions as you like, and run them on any fixtures at any given time.
+Motions are sets of vectors, which are used to rotate the fixtures.\
+You define a delay for how long it takes to reach the next rotation.
 
 # States ([state setup guide]())
-States are collections of settings for fixtures, which can be applied to given fixtures or groups.
+States are collections of settings for fixtures, which can be applied to given fixtures or groups.\
 With a state you can define:
 - turn effect on or off
 - active motion or rotation
@@ -23,12 +24,12 @@ With a state you can define:
 - particle color (if applicable)
 
 # Sequences ([sequence setup guide]())
-Sequences are a sequential list of states, which can be applied to given fixtures or groups after a given delay.
-You can define an initial state and a list of states which each get applied to the given fixtures or groups after the defined delay.
-Each "step" has a delay after wich it will apply its defined state.
+Sequences are a sequential list of states, which can be applied to given fixtures or groups after a given delay.\
+You can define an initial state and a list of states which each get applied to the given fixtures or groups after the defined delay.\
+Each "step" has a delay after wich it will apply its defined state.\
 You can configure how many times it loops.
 
 # Scenes ([scene setup guide]())
-Scenes are like sequences, a sequential list of states, except with scenes you choose in each step which fixtures or groups are given what state.
-Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.
+Scenes are like sequences, a sequential list of states, except with scenes you choose in each step which fixtures or groups are given what state.\
+Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.\
 You can configure how many times it loops.
