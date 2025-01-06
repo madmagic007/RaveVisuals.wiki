@@ -4,7 +4,7 @@ States are collections of settings for fixtures, which can be applied to given f
 
 ### Applying a state
 `/rv fixture applystate <stateName> <fixtureName>`\
-Applies the settinsg from the specified state on the specified fixture.
+Applies the settinsg from the specified state on the fixtures in the specified group.
 
 `/rv group applystate <stateName> <groupName>`\
 Applies the settinsg from the specified state on the specified fixture.
