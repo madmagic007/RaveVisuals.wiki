@@ -10,7 +10,7 @@ Applies the settinsg from the specified state on the fixtures in the specified g
 Applies the settinsg from the specified state on the specified fixture.
 
 # Config
-To create states, edit `plugins/RaveVisual/states.yml`. Make individual states structured like following:
+To create states, edit `plugins/RaveVisual/states.yml`. Make individual states structured like following examples:
 
 ```yaml
 restState:
