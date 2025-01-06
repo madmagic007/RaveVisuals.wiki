@@ -32,6 +32,11 @@ When starting a motion, the named grups runs the named motion on all of its fixt
 Starting a motion also turns all of the fixtures "on"
 
 ---
+### Applying a state
+`/rv group applystate <stateName> <groupName>`\
+Applies the settings from the specified state on the fixtures in the specified groups.
+
+---
 # Config
 Groups can be created and modified all from within the config without the need for commands.  
 To create or modify a group, edit `plugins/RaveVisuals/groups.yml` config file and make sure it is structured like following:
