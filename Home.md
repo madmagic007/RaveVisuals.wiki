@@ -9,7 +9,7 @@ Fixtures are the core component of this plugin. They are the "spots" or "lights"
 Grouping fixtures into groups, allows you to control all of the grouped fixtures together using only the group name. You can create as many groups as you want, each fixture can be in multiple groups at the same time.
 
 # Motions ([motion setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-motions))
-Motions are what makes the fixtures rotate in different directions. Only changes the direction the head is facing (if head is enabled) and the direction of the beam if effect is set to `guardian` or particle shape is set to `line`.
+Motions are what makes the fixtures rotate in different directions. Only changes the direction the head is facing (if head is enabled) and the direction of the beam if effect is set to `guardian` or particle shape is set to `line`.\
 Motions are a set of vectors.
 
 # States ([state setup guide]())
