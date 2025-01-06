@@ -35,7 +35,7 @@ When starting a motion, the named fixture runs the named motion and and runs ind
 
 # Config
 Examples can be found at the [bottom](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-fixtures#config-examples).
-Navigate to plugins/RaveVisuals/ and edit the fixtures.yml file.
+To create or modify a fixture, edit `plugins/RaveVisuals/fixtures.yml`
 
 Each root key will be a config section for a new fixture. The name of this key is the name of the fixture.\
 An example fixture is as follows:
