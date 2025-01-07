@@ -23,4 +23,4 @@ Time it takes in ticks to move between each of the individual angles. This value
 If set to false, the listed angles will be absolute positions. If set to true, the listed angles will be relative to the direction the fixture is currently facing by adding the values. Eg: `0 + 45 = 45` `180 + -45 = 135`
 
 ### Motion
-Must be a list containing direction values, yaw and pitch separated by a space. Either can be in range of -190 to 190 including 0.
+Must be a list containing direction values, yaw and pitch separated by a space. Values range from -180 to 180.
