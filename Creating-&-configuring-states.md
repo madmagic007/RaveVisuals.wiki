@@ -10,12 +10,14 @@ Applies the settings from the specified state on the fixtures in the specified g
 Applies the settings from the specified state on the specified fixture.
 
 # Config
-To create states, edit `plugins/RaveVisual/states.yml`. Make individual states structured like following examples:
+To create states, edit `plugins/RaveVisual/states.yml`.\
+Each root key is a new state.\
+Make individual states structured like following examples:
 
 ```yaml
 restState:
   enable: false
-  rotation: -180 0
+  rotation: -180 45
 
 guardianSquareMotion:
   enable: true
