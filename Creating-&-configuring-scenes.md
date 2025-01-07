@@ -47,7 +47,8 @@ This example scene called `exampleScene1` executes the indexed sections under `s
 * 50 ticks later it applies state with name `idleState` to fixture with name `fixtureName1` and all fixtures in group with name `groupName1`.
 * 200 ticks later it sets the `enable` value of both all fixtures in group with name `groupname` and the fixture named `fixturename` to `false` which means to turn off.\
 This will be looped 5 times, after wich it stops execution.
----
+
+
 ### repetitions
 Integer value defining how many times it loops. Set to 0 to run indefinetly untill stopped externally.
 
