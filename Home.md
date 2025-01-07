@@ -14,6 +14,7 @@ Motions are a set of vectors.
 
 # States ([state setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-states))
 States are collections of settings for fixtures, which can be applied to given fixtures or groups.\
+Used in sequences, scenes or individually.\
 With a state you can define:
 - turn effect on or off
 - active motion or rotation
