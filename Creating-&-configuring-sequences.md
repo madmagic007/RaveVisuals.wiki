@@ -65,11 +65,11 @@ example:
             delay: 10
             state: state2
         2:
-            delay: 20
-            sequence: coolLaserEffect
-        3:
-            delay: 200
+            delay: 30
             sequence: strobe
+        3:
+            delay: 50
+            sequence: coolLaserEffect
         4:
             delay: 500
             effect: guardian
