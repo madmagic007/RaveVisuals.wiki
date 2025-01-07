@@ -49,7 +49,7 @@ This example scene called `exampleScene1` executes the indexed sections under `s
 This will be looped 5 times, after wich it stops execution.
 
 
-### repetitions
+### repetitions:
 Integer value defining how many times it loops. Set to 0 to run indefinetly untill stopped externally.
 
 ### delay:
