@@ -7,7 +7,7 @@ Multiple scenes can run at the same time, so try to not run the same scene twice
 
 ### Stopping a scene
 `/rv scene stop <sceneName>`\
-Stops the specified scene from running
+Stops the specified scene from running.\
 Note: after a scene has finished running, everything will remain as is after the last step, it will not reset to how it was before the first step. Consider creating a default state to apply after scenarios to reset the fixtures.
 
 # Config
