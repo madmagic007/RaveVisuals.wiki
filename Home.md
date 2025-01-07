@@ -26,7 +26,7 @@ With a state you can define:
 
 # Sequences ([sequence setup guide]())
 Sequences are a sequential list of states. Each state gets applied to the given fixture or group after the defined delay. The delay of each individal step is configurable.\
-You can also define an initial state, which will apply first before the sequential list executes. The intial state is not included in the loop.
+You can also define an initial state, which will apply first before the sequential list executes. The intial state is not included in the loop.\
 You can configure how many times it loops.
 
 # Scenes ([scene setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-scenes))
