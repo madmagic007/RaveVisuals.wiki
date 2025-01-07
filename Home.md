@@ -24,7 +24,7 @@ With a state you can define:
 - particle shape (if applicable)
 - particle color (if applicable)
 
-# Sequences ([sequence setup guide]())
+# Sequences ([sequence setup guide](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-sequences))
 Sequences are a sequential list of states. Each state gets applied to the given fixture or group after the defined delay. The delay of each individal step is configurable.\
 You can also define an initial state, which will apply first before the sequential list executes and a final state, which will get apllied after the sequence gets stopped. The intial and final states are not included in the loop.\
 You can configure how many times it loops.
