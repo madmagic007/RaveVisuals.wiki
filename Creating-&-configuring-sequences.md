@@ -9,7 +9,7 @@ Starting a new sequence on a fixture that is already running a sequence, stops t
 `/rv (fixture/group) stopsequence <fixture/group name>`\
 Stops the sequences which are running on the defined fixture or group.\
 If a sequence is started on a group, and stopped on an individual fixture, only that fixture will stop, the others will continue.\
-Stopping a fixture itself (`/sv (fixture/group) stop <fixture/group name>`), will also stop the sequence on it from running.\
+Stopping a fixture or group itself (`/sv (fixture/group) stop <fixture/group name>`), will also stop the sequence on it from running.\
 When stopped, the defined `final` state will get applied.
 
 ## Config
