@@ -21,21 +21,29 @@ Alternatively, you can delete it from the config and reload the plugin with `/rv
 `/rv fixture <start/stop> <name>`\
 This will turn a fixture "on" or "off". This only means it will show its configured effect, this wil not start any motions or sequences.
 
-### Starting / stopping a motion
-`/rv fixture <startmotion/stopmotion> <fixture name> <motion name>`\
-Only when starting a motion must a motion name be specified.\
-When starting a motion, the named fixture runs the named motion and and runs indefinetly untill you stop it with `stopmoton` command.
+### Starting a motion
+`/rv fixture startmotion <fixture name> <motion name>`\
+Starts the specified motion on the specified fixture.\
+Refer to [starting a motion](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-motions#starting-a-motion)
+
+### Stopping a motion
+`/rv fixture stopmotion <fixture name>`\
+Stops any active motion on the specified fixture.\
+Refer to [stopping a motion](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-motions#stopping-a-motion)
 
 ### Applying a state
 `/rv fixture applystate <stateName> <fixtureName>`\
 Applies the settings from the specified state on the specified fixture.
+Refer to [applying a state](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-states#applying-a-state)
 
 ### Running a sequence
 `/rv fixture startsequence <sequenceName> <fixtureName>`\
+Starts the specified sequence on the specified fixture.\
 Refer to [starting a sequence](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-sequences#starting-a-sequence)
 
 ### Stop a sequence
-`/rv fixture stopsequence <sequenceName> <fixtureName>`\
+`/rv fixture stopsequence <fixtureName>`\
+Stops any active sequence on the specified fixture.\
 Refer to [stopping a sequence](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-sequences#stopping-a-sequence)
 
 ---
