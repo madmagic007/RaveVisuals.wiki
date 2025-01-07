@@ -31,9 +31,10 @@ particelLR:
   particle: dust
   color: '#0071FD'
 ```
-Each key is the name of a state.
 
 ### Configurable settings:
+
+Each below key is entirely optional. If not defined, the current values of the fixture will remain.
 | key      | type               | possible values                                                     | description                                                              |
 |----------|--------------------|---------------------------------------------------------------------|--------------------------------------------------------------------------|
 | enable   | boolean            | true or false                                                       | turns the fixture on or off                                              |
