@@ -11,7 +11,7 @@ Stops the specified scene from running
 Note: after a scene has finished running, everything will remain as is after the last step, it will not reset to how it was before the first step. Consider creating a default state to apply after scenarios to reset the fixtures.
 
 # Config
-To create scenes, edit `plugins/RaveVisuals/scenes.yml`. Make individual scenarios structured like following:
+To create scenes, edit `plugins/RaveVisuals/scenes.yml`. Make individual scenes structured like following:
 
 ```yaml
 exampleScene1:
