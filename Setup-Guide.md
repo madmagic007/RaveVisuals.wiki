@@ -3,3 +3,4 @@
 * [Creating & configuring motions](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-motions)
 * [Creating & configuring states](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-states)
 * [Creating & configuring scenes](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-scenes)
+* [Creating & configuring sequences](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-sequences)
