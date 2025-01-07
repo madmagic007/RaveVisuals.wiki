@@ -15,7 +15,7 @@ Each root key is a new state.\
 Make individual states structured like following examples:
 
 ```yaml
-restState:
+idleState:
   enable: false
   rotation: -180 45
 
