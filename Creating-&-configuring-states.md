@@ -24,11 +24,10 @@ guardianSquareMotion:
   motion: square
   effect: guardian
 
-particelLineLR:
+particelLR:
   enable: true
   motion: leftRight
   effect: particle
-  shape: line
   particle: dust
   color: '#0071FD'
 ```
