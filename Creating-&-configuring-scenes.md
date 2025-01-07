@@ -51,7 +51,6 @@ This will be looped 5 times, after wich it stops execution.
 ### repetitions
 Integer value defining how many times it loops. Set to 0 to run indefinetly untill stopped externally.
 
----
 ### delay:
 Integer value in ticks it will wait before executing this section.
 
