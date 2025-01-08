@@ -28,5 +28,46 @@ Run `/sv generateNewAuthorizationToken` to generate a new random, 16 character a
 # Endpoints
 
 ## /set
-Listens for POST requests containing JSON formatted content.\
+Listens for POST requests containing JSON formatted content as following examples:
 
+```JSON
+{
+    "targetFixtures": [
+        "left",
+        "right"
+    ],
+    "targetGroups": [
+        "backRow"
+    ],
+    "state": {
+        "enable": true,
+        "effect": "guardian",
+        "rotation": "-180 45",
+        "particle": "dust",
+        "shape": "line",
+        "color": "#0071FD",
+        "sequence": "coolSequence"
+    }
+}
+```
+or
+
+```JSON
+{
+    "targetGroups": [
+        "leftSide",
+        "rightSide"
+    ],
+    "state": "awesomeStateExample"
+}
+```
+
+| Key          | Type                  | Possible values                 | Description                     |
+|--------------|-----------------------|---------------------------------|---------------------------------|
+| fixtureNames | JSON string array     | Any fixture names               | The targeted fixtures, optional |
+| groupNames   | JSON string array     | Any group names                 | The targeted groups, optional   |
+| state        | String or JSON object | State name or state JSON object | Read below                      |
+
+### State field:
+The state field can either be a JSON object, in this case, the content of the JSON object can be any value(s) from [states](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-states#configurable-settings), formatted as JSON content.\
+Alternatively, the state field can be a string, in this case it should be the name of a defined state from `states.yml` config file.
