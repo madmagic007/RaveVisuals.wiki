@@ -34,6 +34,10 @@ Scenes are like sequences, a sequential list of states, except with scenes you c
 Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.\
 You can configure how many times it loops.
 
+# Web API ([using the web API](https://github.com/madmagic007/RaveVisuals/wiki/Using-the-wep-API))
+The web API allows you to control fixtures or set vars remotely or locally over the network.\
+This might allow for some sweet integrations into professional pyrotechnics software.
+
 # Vars ([using vars](https://github.com/madmagic007/RaveVisuals/wiki/Using-vars))
 Varibles allow you to template and change any number, such as delays for motions, sequences and scenes, at runtime with a single command.\
 Any number (except for location and rotations) can be defined as a var.
