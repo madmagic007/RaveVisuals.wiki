@@ -28,7 +28,7 @@ Run `/sv generateNewAuthorizationToken` to generate a new random, 16 character a
 # Endpoints
 
 ## /set
-Listens for POST requests containing JSON formatted content as following examples:
+Applies states to given fixtures or groups, post JSON content as following examples:
 
 ```JSON
 {
@@ -71,3 +71,18 @@ or
 ### State field:
 The state field can either be a JSON object, in this case, the content of the JSON object can be any value(s) from [states](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-states#configurable-settings), formatted as JSON content.\
 Alternatively, the state field can be a string, in this case it should be the name of a defined state from `states.yml` config file.
+
+# /setvar
+Change the value of vars, post JSON content as following examples:
+```JSON
+{
+    "varA": 2,  
+    "varB": 6.8,
+    "exampleVar": "exampleOtherVar"
+}
+```
+
+Each key of the JSON object is the name of the var to be changed. If the var does not exist, this key will be ignored.\
+You can put as many keys as you want. Each listed key will be checked one by one.\
+You can also fill the name of a different var for the value, like the `/rv var set` command, it will update the value once, it will not be a permanent reference.\
+Keep in mind, JSON objects have no defined order. The order of var updates is unpredictable. This means, if you have defined 'varA' as 2 in the config, and set the value of 'varA' to 5 with the api, and in the same post request set 'varB' to 'varA', theres a 50/50 chance that 'varB' might be either 2 or 5.
