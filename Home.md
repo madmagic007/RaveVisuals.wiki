@@ -33,3 +33,7 @@ You can configure how many times it loops.
 Scenes are like sequences, a sequential list of states, except with scenes you choose in each step which fixtures or groups are given what state.\
 Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.\
 You can configure how many times it loops.
+
+# Vars ([using vars](https://github.com/madmagic007/RaveVisuals/wiki/Using-vars))
+Varibles allow you to template and change any number, such as delays for motions, sequences and scenes, at runtime with a single command.\
+Any number (except for location and rotations) can be defined as a var.
