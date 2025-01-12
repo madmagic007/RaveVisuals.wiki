@@ -1,5 +1,3 @@
-States are collections of settings for fixtures, which can be applied to given fixtures or groups.
-
 # Commands
 
 ### Applying a state
