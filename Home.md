@@ -34,10 +34,14 @@ Scenes are like sequences, a sequential list of states, except with scenes you c
 Each "step" has a delay after wich it will apply it's state to it's defined fixtures or groups.\
 You can configure how many times it loops.
 
-# Web API ([using the web API](https://github.com/madmagic007/RaveVisuals/wiki/Using-the-wep-API))
-The web API allows you to control fixtures or set vars remotely or locally over the network.\
-This might allow for some sweet integrations into professional pyrotechnics software.
-
 # Vars ([using vars](https://github.com/madmagic007/RaveVisuals/wiki/Using-vars))
 Varibles allow you to template and change any number, such as delays for motions, sequences and scenes, at runtime with a single command.\
 Any number (except for location and rotations) can be defined as a var.
+
+# Commands ([using commands](https://github.com/madmagic007/RaveVisuals/wiki/Using-commands))
+Commands in RaveVisuals are a collection of any other (minecraft or from other plugin) commands, which can collectively be executed when desired.\
+This is most usefull for turning on redstone lamps, placing/removing blocks etc. But can also be used to trigger multiple scenes or sequences at the same time.
+
+# Web API ([using the web API](https://github.com/madmagic007/RaveVisuals/wiki/Using-the-wep-API))
+The web API allows you to control fixtures or set vars remotely or locally over the network.\
+This might allow for some sweet integrations into professional pyrotechnics software.
