@@ -29,4 +29,4 @@ onlyoddbulbs:
 ```
 
 # Commands in RaveVisuals
-Command sequences can be ran either by command, or from within scenes or the web API.
+Command sequences can be ran either by command, or from within [scenes](https://github.com/madmagic007/RaveVisuals/wiki/Creating-&-configuring-scenes#running-commands) or the [web API](https://github.com/madmagic007/RaveVisuals/wiki/Using-the-web-API#commands).
