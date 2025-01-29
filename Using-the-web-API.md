@@ -99,3 +99,21 @@ Run any minecraft/plugin commands or command sequences defined in `commands.yml`
 
 Each entry of the JSON array should be a string.\
 First will be checked if each command entry is the exact name of a command defined in `commands.yml` and run those. If not, then it will try to run it as a command as is.
+
+# /scene
+Start or stop scenes. Post **JSON object** as following example:
+```JSON
+{
+    "start": [
+        "sceneNameToStart"
+    ],
+    "stop": [
+        "sceneNameToStop"
+    ]
+}
+```
+
+| Key   | Type              | Possible values | Description               |
+|-------|-------------------|-----------------|---------------------------|
+| start | JSON string array | Any scene name  | Scenes to start, optional |
+| stop  | JSON string array | Any scene name  | Scenes to stop, optional  |
